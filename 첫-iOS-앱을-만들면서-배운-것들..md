@@ -10,4 +10,5 @@
 
 3. Firebase Auth와 Database 는 별도의 권한 설정이 필요하다
 
-4. 음성인식
+4. 음성인식  
+ios 음성 인식 api 검색
