@@ -9,3 +9,5 @@
    2. 별도로 추가  (Spring 이미지)
 
 3. Firebase Auth와 Database 는 별도의 권한 설정이 필요하다
+
+4. 음성인식
